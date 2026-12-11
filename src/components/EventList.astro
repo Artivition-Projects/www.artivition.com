@@ -1,0 +1,10 @@
+---
+import records from '../data/events.json';
+import { escapeHtml, safeUrl, fill } from '../data/render';
+import row0 from "../markup/events-row-0.html?raw";
+const templates = [row0];
+interface Props { markup: string }
+const { markup } = Astro.props;
+const items = records.filter(r => r.published === true).map(r => fill(templates[r.templateIndex], {NAME: escapeHtml(r.name), DESCRIPTION: escapeHtml(r.description), IMAGE: safeUrl(r.image), LINK: safeUrl(r.link), LOCATION: escapeHtml(r.location), DATE: escapeHtml(r.date), START: escapeHtml(r.startTime), END: escapeHtml(r.endTime)})).join('');
+---
+<Fragment set:html={fill(markup, {ITEMS: items})} />

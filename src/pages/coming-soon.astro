@@ -1,0 +1,16 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Footer from "../components/Footer.astro";
+import Navigation from "../components/Navigation.astro";
+import Section from "../components/Section.astro";
+import part0 from "../markup/coming-soon-0-navigation.html?raw";
+import part1 from "../markup/coming-soon-1-section.html?raw";
+import part2 from "../markup/coming-soon-2-section.html?raw";
+import part3 from "../markup/coming-soon-3-footer.html?raw";
+---
+<BaseLayout title={"Coming Soon"} htmlClass={"w-mod-js wf-instrumentsans-n3-active wf-instrumentsans-n4-active wf-instrumentsans-n5-active wf-instrumentsans-n6-active wf-instrumentsans-n7-active wf-spacegrotesk-n3-active wf-spacegrotesk-n4-active wf-spacegrotesk-n5-active wf-spacegrotesk-n6-active wf-spacegrotesk-n7-active wf-active"} bodyClass={"body-no-side-scroll"} headMarkup={"<link href=\"/assets/design-system.css\" rel=\"stylesheet\" type=\"text/css\"/><link href=\"/assets/fonts.css\" media=\"all\" rel=\"stylesheet\"/>\n <style>\n  .hero-content-container,\n  .nav_bar-content-container {\n    max-width: min(1568px, 100vw) !important;\n    box-sizing: border-box !important;\n    padding-left: 80px !important;\n    padding-right: 80px !important;\n  }\n\n  /* Zero out the parent container's padding so it doesn't double up */\n  .container.hero-content,\n  .nav_bar-container {\n    padding-left: 0 !important;\n    padding-right: 0 !important;\n    margin-left: 0 !important;\n    margin-right: 0 !important;\n  }\n\n  html {\n    overflow-x: hidden;\n  }\n</style> <link href=\"/assets/site.css\" rel=\"stylesheet\"/><link href=\"/assets/69f37e843a09d2f0a950a9d7_red-dot-no-glow.svg\" rel=\"icon\"/>"}>
+<Navigation markup={part0} />
+<Section markup={part1} />
+<Section markup={part2} />
+<Footer markup={part3} />
+</BaseLayout>

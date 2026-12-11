@@ -1,0 +1,69 @@
+[
+  {
+    "route": "/404",
+    "preview": "404.html",
+    "fragments": [
+      "404-0-section.html",
+      "404-1-section.html"
+    ]
+  },
+  {
+    "route": "/coming-soon",
+    "preview": "coming-soon/index.html",
+    "fragments": [
+      "coming-soon-0-navigation.html",
+      "coming-soon-1-section.html",
+      "coming-soon-2-section.html",
+      "coming-soon-3-footer.html"
+    ]
+  },
+  {
+    "route": "/events",
+    "preview": "events/index.html",
+    "fragments": [
+      "events-0-navigation.html",
+      "events-1-eventlist.html",
+      "events-2-section.html",
+      "events-3-footer.html"
+    ]
+  },
+  {
+    "route": "/",
+    "preview": "index.html",
+    "fragments": [
+      "index-0-navigation.html",
+      "index-1-section.html",
+      "index-2-section.html",
+      "index-3-section.html",
+      "index-4-section.html",
+      "index-5-section.html",
+      "index-6-footer.html"
+    ]
+  },
+  {
+    "route": "/kma-review/2026-kma-review",
+    "preview": "kma-review/2026-kma-review/index.html",
+    "fragments": [
+      "2026-kma-review-0-article.html",
+      "2026-kma-review-1-footer.html"
+    ]
+  },
+  {
+    "route": "/projects",
+    "preview": "projects/index.html",
+    "fragments": [
+      "projects-0-navigation.html",
+      "projects-1-projectlist.html",
+      "projects-2-section.html",
+      "projects-3-section.html",
+      "projects-4-footer.html"
+    ]
+  },
+  {
+    "route": "/styles",
+    "preview": "styles/index.html",
+    "fragments": [
+      "styles-0-section.html"
+    ]
+  }
+]

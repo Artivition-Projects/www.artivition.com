@@ -1,0 +1,9 @@
+---
+interface Props { title: string; htmlClass: string; bodyClass: string; headMarkup: string }
+const { title, htmlClass, bodyClass, headMarkup } = Astro.props;
+---
+<!doctype html>
+<html lang="en" class={htmlClass}>
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>{title}</title><Fragment set:html={headMarkup} /></head>
+<body class={bodyClass}><slot /><script is:inline src="/site.js" defer></script></body>
+</html>

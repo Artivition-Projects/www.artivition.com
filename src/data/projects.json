@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "artivition-podcast",
+    "published": true,
+    "name": "Artivition Podcast",
+    "description": "Critical discourse with artists, educators, and changemakers on Artivism and social innovation",
+    "image": "/assets/6af1312aa563fd350c9f28c1_6a77c8f9962c0290fc52f2cd_artivitionprojects.jpg",
+    "link": "#",
+    "categories": [
+      "educational-programs",
+      "social-innovation",
+      "publications"
+    ],
+    "displayTags": [
+      "Social Innovation",
+      "Educational Program"
+    ],
+    "templateIndex": 0
+  },
+  {
+    "slug": "kma-exhibition",
+    "published": true,
+    "name": "KMA Exhibition",
+    "description": "The 1st Knowledge Media Arts Exhibition 2026.7.19-7.29",
+    "image": "/assets/6a77cd94971741fc331d13f8_screenshot-2026-08-08-at-20.44.57.png",
+    "link": "/kma-review/2026-kma-review",
+    "categories": [
+      "public-art",
+      "exhibitions"
+    ],
+    "displayTags": [
+      "Social Innovation",
+      "Educational Program"
+    ],
+    "templateIndex": 0
+  },
+  {
+    "slug": "fall-of-artica",
+    "published": true,
+    "name": "FoA Game",
+    "description": "A safe space for public discourse",
+    "image": "/assets/6a713f821dc4ce3b59c074cc_foa.webp",
+    "link": "https://www.foagame.org/",
+    "categories": [],
+    "displayTags": [
+      "Social Innovation",
+      "Educational Program"
+    ],
+    "templateIndex": 0
+  }
+]

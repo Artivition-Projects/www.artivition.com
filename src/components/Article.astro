@@ -1,0 +1,6 @@
+---
+import { fill } from '../data/render';
+interface Props { markup: string; review: { headingHtml: string; bodyHtml: string } }
+const { markup, review } = Astro.props;
+---
+<Fragment set:html={fill(markup, {headingHtml: review.headingHtml, bodyHtml: review.bodyHtml})} />

@@ -1,0 +1,13 @@
+/* Reconstructed from original Webflow IX3 hover timeline. */
+@media (min-width: 992px) and (hover: hover) and (pointer: fine) {
+.project-link-block .double-image-wrapper {position:relative; flex-shrink:0;}
+.project-link-block .double-image-wrapper .project-image.cms-list-item.image {position:absolute;top:0;left:0;display:block;max-width:none;transition:transform .2s cubic-bezier(.165,.84,.44,1),width .2s cubic-bezier(.165,.84,.44,1),height .2s cubic-bezier(.165,.84,.44,1);}
+.project-link-block .project-tags.event {transition:opacity .2s cubic-bezier(.165,.84,.44,1);}
+.project-link-block img.link-animated-icon {transition:transform .2s cubic-bezier(.165,.84,.44,1);}
+.project-link-block:is(:hover,:focus-visible) {z-index:10;border-color:var(--red);}
+.project-link-block:is(:hover,:focus-visible) .project-image.cms-list-item.image {width:270px!important;height:148px!important;transform:translate(-48px,-84px);}
+.project-link-block:is(:hover,:focus-visible) .project-image.cms-list-item.image.extra {width:270px!important;height:184px!important;transform:translate(48px,84px);}
+.project-link-block:is(:hover,:focus-visible) .project-tags.event {opacity:0!important;}
+.project-link-block:is(:hover,:focus-visible) img.link-animated-icon {transform:translate(39px,-39px)!important;}
+}
+@media (prefers-reduced-motion: reduce) {.project-link-block .double-image-wrapper img,.project-link-block .project-tags.event,.project-link-block img.link-animated-icon {transition:none!important;}}

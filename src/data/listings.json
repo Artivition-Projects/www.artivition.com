@@ -1,0 +1,39 @@
+{
+  "projects": [
+    {
+      "name": "FoA Game",
+      "slug": "fall-of-artica",
+      "categories": [
+        ""
+      ],
+      "description": "A safe space for public discourse"
+    },
+    {
+      "name": "KMA Exhibition",
+      "slug": "kma-exhibition",
+      "categories": [
+        "public-art",
+        "exhibitions"
+      ],
+      "description": "The 1st Knowledge Media Arts Exhibition 2026.7.19-7.29"
+    },
+    {
+      "name": "Artivition Podcast",
+      "slug": "artivition-podcast",
+      "categories": [
+        "educational-programs",
+        "social-innovation",
+        "publications"
+      ],
+      "description": "Critical discourse with artists, educators, and changemakers on Artivism and social innovation"
+    }
+  ],
+  "events": [
+    {
+      "name": "The 1st KMA Exhibition Opening Reception",
+      "slug": "the-1st-kma-exhibition",
+      "location": "Dupont Rail Gallery, 1444 Dupont St, Unit 10, Toronto",
+      "description": "The 1st Knowledge Media Arts Exhibition: A Dystipian Game for Change is an experimental exhibition of trans-media arts. KMA participating artists bring together light, sound, moving image, installation, and interactive media to create a communal, interactive experience."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<div class="w-dyn-item" data-categories="@@CATEGORIES@@" role="listitem"><a class="project-link-block w-inline-block" href="@@LINK@@"><div class="project-block cms-list-item"><div class="project-text cms-list-item"><div class="project-index event"><div class="serial-number text-subheading04"></div><div class="code-embed w-embed"><style>
+/* Resets the counter at the top of the dynamic list container */
+.w-dyn-list { 
+  counter-reset: webflow-counter; 
+}
+
+/* Tells each item in the list to increment the count by 1 */
+.w-dyn-item { 
+  counter-increment: webflow-counter; 
+}
+
+/* Injects the live number directly before your styled text class */
+.serial-number::after { 
+  content: counter(webflow-counter, decimal-leading-zero);
+}
+
+/* Hides any fallback placeholder text you typed in Webflow */
+.serial-number {
+  /* font-size: 0; */
+}
+.serial-number::before {
+  /* font-size: 1rem; /* Set this to match your desired text size */
+}
+</style>
+</div></div><div class="event-title text-headingh4">@@NAME@@</div></div><div class="project-details-wrapper"><div class="project-description event text-subheading04"><div class="project-text-block">@@DESCRIPTION@@</div><div class="link-block-wrapper"><div class="spacer-block"></div></div></div><div class="double-image-wrapper"><img alt="" class="project-image cms-list-item image" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px" src="@@IMAGE@@" style="height: 58px; width: 245px;"/><img alt="" class="project-image cms-list-item image extra" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px" src="@@IMAGE@@" style="height: 58px; width: 245px;"/></div><div class="project-tags-wrapper cms-list-item"><div class="project-tags event" style="opacity: 1;"><div class="project-tag text-subheading05">@@TAG0@@</div><div class="project-tag text-subheading05">@@TAG1@@</div></div><img alt="" class="link-animated-icon" loading="lazy" src="/assets/69f4be95bdf4b2c3656e1438_arrow-ur-white.svg" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"/><div class="link-animated-icon hidden w-embed" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"><svg fill="none" height="20" viewbox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M18.089 10.2441L16.9106 9.06575L11.5445 14.4319C11.282 14.6944 10.8332 14.5085 10.8332 14.1373V1.32161H9.1665V14.1373C9.1665 14.5085 8.71769 14.6944 8.45521 14.4319L3.08903 9.06575L1.91064 10.2441L9.99984 18.3333L18.089 10.2441Z" fill="currentColor"></path>
+</svg>
+</div></div></div></div></a></div>

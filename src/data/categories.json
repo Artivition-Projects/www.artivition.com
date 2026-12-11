@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "Public Art",
+    "Slug": "public-art",
+    "Description": ""
+  },
+  {
+    "Name": "Social Innovation",
+    "Slug": "social-innovation",
+    "Description": ""
+  },
+  {
+    "Name": "Exhibitions",
+    "Slug": "exhibitions",
+    "Description": ""
+  },
+  {
+    "Name": "Publications",
+    "Slug": "publications",
+    "Description": ""
+  },
+  {
+    "Name": "Educational Programs",
+    "Slug": "educational-programs",
+    "Description": ""
+  }
+]

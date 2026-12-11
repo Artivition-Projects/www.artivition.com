@@ -1,0 +1,46 @@
+[
+  {
+    "Name": "Content Writer",
+    "Slug": "project-contributor-1"
+  },
+  {
+    "Name": "Graphic Designer",
+    "Slug": "project-contributor-2"
+  },
+  {
+    "Name": "Web Developer",
+    "Slug": "project-contributor-3"
+  },
+  {
+    "Name": "SEO Specialist",
+    "Slug": "project-contributor-4"
+  },
+  {
+    "Name": "Project Manager",
+    "Slug": "project-contributor-5"
+  },
+  {
+    "Name": "Social Media Manager",
+    "Slug": "project-contributor-6"
+  },
+  {
+    "Name": "Data Analyst",
+    "Slug": "project-contributor-7"
+  },
+  {
+    "Name": "Quality Assurance Tester",
+    "Slug": "project-contributor-8"
+  },
+  {
+    "Name": "User Experience Designer",
+    "Slug": "project-contributor-9"
+  },
+  {
+    "Name": "Technical Writer",
+    "Slug": "project-contributor-10"
+  },
+  {
+    "Name": "Founder",
+    "Slug": "founder"
+  }
+]

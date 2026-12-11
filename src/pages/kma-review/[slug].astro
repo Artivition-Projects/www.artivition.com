@@ -1,0 +1,14 @@
+---
+import reviews from "../../data/reviews.json";
+export function getStaticPaths() { return reviews.filter(r => r.published === true).map(review => ({params: {slug: review.slug}, props: {review}})); }
+const { review } = Astro.props;
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Article from "../../components/Article.astro";
+import Footer from "../../components/Footer.astro";
+import part0 from "../../markup/2026-kma-review-0-article.html?raw";
+import part1 from "../../markup/2026-kma-review-1-footer.html?raw";
+---
+<BaseLayout title={"Artivition Projects (Published Site)"} htmlClass={"w-mod-js wf-instrumentsans-n3-active wf-instrumentsans-n4-active wf-instrumentsans-n5-active wf-instrumentsans-n6-active wf-instrumentsans-n7-active wf-spacegrotesk-n3-active wf-spacegrotesk-n4-active wf-spacegrotesk-n5-active wf-spacegrotesk-n6-active wf-spacegrotesk-n7-active wf-active"} bodyClass={""} headMarkup={"<meta content=\"noindex\" name=\"robots\"/><link href=\"/assets/design-system.css\" rel=\"stylesheet\" type=\"text/css\"/><link href=\"/assets/fonts.css\" media=\"all\" rel=\"stylesheet\"/>\n <style>\n  .hero-content-container,\n  .nav_bar-content-container {\n    max-width: min(1568px, 100vw) !important;\n    box-sizing: border-box !important;\n    padding-left: 80px !important;\n    padding-right: 80px !important;\n  }\n\n  /* Zero out the parent container's padding so it doesn't double up */\n  .container.hero-content,\n  .nav_bar-container {\n    padding-left: 0 !important;\n    padding-right: 0 !important;\n    margin-left: 0 !important;\n    margin-right: 0 !important;\n  }\n\n  html {\n    overflow-x: hidden;\n  }\n</style> <link href=\"/assets/site.css\" rel=\"stylesheet\"/><link href=\"/assets/69f37e843a09d2f0a950a9d7_red-dot-no-glow.svg\" rel=\"icon\"/>"}>
+<Article markup={part0} review={review} />
+<Footer markup={part1} />
+</BaseLayout>
