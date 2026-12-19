@@ -4,6 +4,13 @@ const { title, htmlClass, bodyClass, headMarkup } = Astro.props;
 ---
 <!doctype html>
 <html lang="en" class={htmlClass}>
-<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>{title}</title><Fragment set:html={headMarkup} /></head>
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>{title}</title><Fragment set:html={headMarkup} />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-light.png" media="(prefers-color-scheme: light)" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-dark.png" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512.png" />
+</head>
 <body class={bodyClass}><slot /><script is:inline src="/site.js" defer></script></body>
 </html>
